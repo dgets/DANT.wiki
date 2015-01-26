@@ -2,4 +2,6 @@ _DANT_ is my first real attempt at doing a fully fledged application in the C# l
 
 Unfortunately, I had to leave this project for a couple of years due to the crashing of my primary machine that I used for Windows development.  Now that I've got this capability back, it's time to start polishing the rust off of my skills here.  :)
 
+![Screenshot of DANT program window](http://i1299.photobucket.com/albums/ag66/dgets/Screenshots/DANT-runshot_zpseoj48zai-1.png)
+
 Stay tuned for documentation of the OO model utilized here, and changes that I will be implementing in the near future, as I've learned much more about how to handle this correctly since.
