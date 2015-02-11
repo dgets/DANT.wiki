@@ -13,3 +13,9 @@ Stay tuned for documentation of the OO model utilized here, and changes that I w
 ## Saved Timer/Alarm Record Structure
 
 * [[Saved Record Structure]]
+
+## General OO Layout
+### Global Classes
+
+* [[Alarm Class OO Layout]]
+* [[Timer Class OO Layout]]
