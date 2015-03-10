@@ -11,3 +11,14 @@ This object contains all of the information for stopped or running Alarms.
 
 ## Methods
 * `returnCountdown()` -- returns a _String_ containing the displayable formatted text of how much time is left
+* `toggleRunning()` -- flips the running status
+* `checkIfFiring()` -- returns based on whether or not the time has been reached
+
+### Getters/setters
+* `getInterval()`
+* `setInterval()`
+* `getHasRung()`
+* `setHasRung()`
+* `getRunning()`
+* `setRunning()`
+
